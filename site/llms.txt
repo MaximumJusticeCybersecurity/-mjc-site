@@ -159,6 +159,12 @@ The field kit does not certify that an AI output is correct, provide legal or in
 MSP commercial conversation:
 Bring one AI-assisted decision where being wrong actually matters and evaluate what evidence, human authority, and decision record should exist before or after action.
 
+## MJC Brain (live demo)
+- Live demo page: https://app.maximumjusticecybersecurity.com/brain-demo
+- The MJC Brain is an AI operating brain for business teams. It prioritizes who to contact and why, shows its reasoning, and drafts next steps for human approval.
+- Communications are draft-only; a person approves before anything is sent or changed.
+- The public demo uses a fictional company and fictional records. Paid pilots are scoped in writing.
+
 ## Public calls to action
 
 - AI Decision Assurance executive authority guide: https://app.maximumjusticecybersecurity.com/ai-decision-assurance
